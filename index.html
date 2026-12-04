@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VIZO: see your home before it’s built</title>
-<meta name="description" content="VIZO turns a builder’s drawings into a 3D home at exact scale, checked against your drawings, ready to walk through and furnish. Coming soon.">
+<meta name="description" content="VIZO turns a builder’s drawings into a 3D home at exact scale, checked against your drawings, ready to walk through and furnish. Now onboarding builders.">
 <meta property="og:title" content="VIZO: see your home before it’s built">
-<meta property="og:description" content="From a builder’s drawings to a 3D home at exact scale, checked against your drawings. Coming soon.">
+<meta property="og:description" content="From a builder’s drawings to a 3D home at exact scale, checked against your drawings. Now onboarding builders.">
 <meta property="og:image" content="https://vizo.com.au/assets/street.webp">
 <meta name="theme-color" content="#171614">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23FFD36B'/%3E%3Cstop offset='1' stop-color='%23F4A950'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M8 9l8 15 8-15' fill='none' stroke='%23171614' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -103,6 +103,8 @@ h3{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.015em}
 
 footer{padding:28px 0 36px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+footer .legal{margin-top:10px;font-size:13.5px}
+footer a{text-underline-offset:3px}
 
 @media (max-width:980px){
 .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -127,23 +129,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
 </style>
 </head>
 <body>
-<a class="notice" href="#access">VIZO is coming soon. <u>Get early access</u></a>
+<a class="notice" href="#access">VIZO is now onboarding builders. <u>Book a demo</u></a>
 <nav class="nav" aria-label="Main">
 <a class="logo" href="#top">VIZO</a>
 <a class="link" href="#how">How it works</a>
 <a class="link" href="#features">Features</a>
 <a class="link" href="#who">Who it’s for</a>
-<a class="btn grad" href="#access">Get early access</a>
+<a class="link" href="#about">About</a>
+<a class="btn grad" href="#access">Book a demo</a>
 </nav>
 
 <main id="top">
 <div class="hero">
 <div class="layer sky"><img src="assets/home-front.webp" width="1920" height="808" alt="A 3D image of the front of a modern single-storey home"></div>
 <div class="copy">
-<div class="pills"><span class="pill">Coming soon</span><span class="pill">Exact scale</span><span class="pill">Checked against your drawings</span></div>
+<div class="pills"><span class="pill">Now onboarding builders</span><span class="pill">Exact scale</span><span class="pill">Checked against your drawings</span></div>
 <h1>See your home before it’s built</h1>
 <p class="lede">VIZO turns a builder’s drawings into a 3D home at exact scale, ready to walk through and furnish.</p>
-<div class="acts"><a class="btn white" href="#access">Get early access</a><a class="btn ghost" href="#how">See how it works</a></div>
+<div class="acts"><a class="btn white" href="#access">Book a demo</a><a class="btn ghost" href="#how">See how it works</a></div>
 </div>
 <span class="tag r">3D image from drawings</span>
 </div>
@@ -193,19 +196,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
 <article class="card pad"><h3>Homeowners</h3><p>Walk through your future home and try furniture in it before the slab is poured.</p></article>
 </div>
 </div></section>
+
+<section id="about"><div class="wrap">
+<h2>About VIZO</h2>
+<p class="sub">VIZO is an Australian company based in Victoria. We help builders show their buyers the home, at exact scale, before it’s built, so decisions are made with confidence and fewer surprises reach the site.</p>
+</div></section>
 </main>
 
 <section class="access" id="access" style="padding:0">
 <img src="assets/rear.webp" alt="" loading="lazy">
 <div class="in">
-<h2>Be first to see VIZO</h2>
-<p>Tell us about your next project and we’ll be in touch when early access opens.</p>
-<a class="btn white" href="mailto:hello@vizo.com.au?subject=VIZO%20early%20access">Email us for early access</a>
+<h2>See VIZO with your own homes</h2>
+<p>Tell us about your builds and we’ll arrange a demo.</p>
+<a class="btn white" href="mailto:hello@vizo.com.au?subject=VIZO%20demo">Email us to book a demo</a>
 </div>
 <span class="still end">3D image from drawings</span>
 </section>
 
-<footer><div class="wrap"><span>© 2026 VIZO. All rights reserved.</span><span>The home shown is a VIZO demo design. All house images are 3D images from drawings.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Vizo Pty Ltd. All rights reserved.</span><span><a href="privacy.html">Privacy</a> · <a href="mailto:hello@vizo.com.au">hello@vizo.com.au</a></span></div><div class="wrap legal"><span>VIZO is operated by Vizo Pty Ltd (ACN 703 927 557) as trustee for the VIZO Unit Trust, ABN 82 804 627 997. Victoria, Australia.</span><span>The home shown is a VIZO demo design. All house images are 3D images from drawings.</span></div></footer>
 
 <script>
 ["contextmenu","dragstart"].forEach(function(t){document.addEventListener(t,function(e){var n=e.target;if(n.closest&&!n.closest("a")&&n.closest("img,.hero,.compare,.photo,.shot,.access"))e.preventDefault()})});
